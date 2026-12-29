@@ -1,0 +1,29 @@
+{
+  "name": "CS 自习室 5.0",
+  "short_name": "CS 自习室",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f3",
+  "theme_color": "#105745",
+  "description": "计算机与数学双线学习，包含编程实践、视频导学、阶段项目和复习。",
+  "icons": [
+    {
+      "src": "app/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
